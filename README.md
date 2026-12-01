@@ -47,7 +47,3 @@ class Yuvraj:
     focus = ["backend", "platform", "distributed systems"]
     web = "https://yuvrajbhogle.com"
 ```
-
-<div align="center">
-  <img src="https://github.com/yuvrajbhogle/yuvrajbhogle/blob/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph being eaten by a snake"/>
-</div>
