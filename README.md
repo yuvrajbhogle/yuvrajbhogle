@@ -26,7 +26,7 @@ What I work on most:
   <img src="https://img.shields.io/badge/PostgreSQL-282828?style=for-the-badge&logo=postgresql&logoColor=22C55E">
   <img src="https://img.shields.io/badge/Redis-282828?style=for-the-badge&logo=redis&logoColor=22C55E">
   <img src="https://img.shields.io/badge/Celery-282828?style=for-the-badge&logo=celery&logoColor=22C55E">
-  <img src="https://img.shields.io/badge/AWS%20CDK-282828?style=for-the-badge&logo=amazonwebservices&logoColor=22C55E">
+  <img src="https://img.shields.io/badge/AWS%20CDK-282828?style=for-the-badge">
   <img src="https://img.shields.io/badge/Docker-282828?style=for-the-badge&logo=docker&logoColor=22C55E">
   <img src="https://img.shields.io/badge/HTMX-282828?style=for-the-badge&logo=htmx&logoColor=22C55E">
   <img src="https://img.shields.io/badge/TypeScript-282828?style=for-the-badge&logo=typescript&logoColor=22C55E">
